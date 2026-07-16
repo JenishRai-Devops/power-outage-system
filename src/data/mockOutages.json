@@ -1,0 +1,268 @@
+[
+  {
+    "id": "OUT-2026-0001",
+    "location": {
+      "line1": "Near Bardoli Bus Stand, Station Road",
+      "village": "Bardoli",
+      "city": "Surat",
+      "state": "Gujarat",
+      "pincode": "394601"
+    },
+    "reason": "Tree Fell on Main Power Line",
+    "reasonCode": "tree_fall",
+    "status": "in_progress",
+    "affectedHouseholds": 240,
+    "reportedAt": "2026-07-16T08:45:00+05:30",
+    "lastUpdated": "2026-07-16T11:15:00+05:30",
+    "estimatedRestoration": "2026-07-16T15:30:00+05:30",
+    "technician": { "id": "TECH-102", "name": "R. Patel" },
+    "notes": "Crew dispatched, awaiting crane for tree removal."
+  },
+  {
+    "id": "OUT-2026-0002",
+    "location": {
+      "line1": "Sector 4, Near Gokuldham Society",
+      "village": "Gokuldham",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": "380015"
+    },
+    "reason": "Transformer Failure due to Overloading",
+    "reasonCode": "transformer_failure",
+    "status": "active",
+    "affectedHouseholds": 450,
+    "reportedAt": "2026-07-16T12:00:00+05:30",
+    "lastUpdated": "2026-07-16T12:15:00+05:30",
+    "estimatedRestoration": "2026-07-16T18:00:00+05:30",
+    "technician": { "id": "TECH-101", "name": "A. Sharma" },
+    "notes": "Technician team heading to location to assess damage."
+  },
+  {
+    "id": "OUT-2026-0003",
+    "location": {
+      "line1": "Main Market Area, Near Clock Tower",
+      "village": "Navsari Town",
+      "city": "Navsari",
+      "state": "Gujarat",
+      "pincode": "396445"
+    },
+    "reason": "Scheduled Substation Upgrade",
+    "reasonCode": "scheduled_maintenance",
+    "status": "maintenance",
+    "affectedHouseholds": 800,
+    "reportedAt": "2026-07-16T06:00:00+05:30",
+    "lastUpdated": "2026-07-16T09:00:00+05:30",
+    "estimatedRestoration": "2026-07-16T14:00:00+05:30",
+    "technician": { "id": "TECH-103", "name": "M. Mehta" },
+    "notes": "Planned grid upgrading. Work is 60% complete."
+  },
+  {
+    "id": "OUT-2026-0004",
+    "location": {
+      "line1": "High Street Road, Opposite Civil Hospital",
+      "village": "Adajan",
+      "city": "Surat",
+      "state": "Gujarat",
+      "pincode": "395009"
+    },
+    "reason": "Technical Fault in Feeder Line",
+    "reasonCode": "technical_fault",
+    "status": "in_progress",
+    "affectedHouseholds": 150,
+    "reportedAt": "2026-07-16T10:15:00+05:30",
+    "lastUpdated": "2026-07-16T12:30:00+05:30",
+    "estimatedRestoration": "2026-07-16T14:45:00+05:30",
+    "technician": { "id": "TECH-101", "name": "A. Sharma" },
+    "notes": "Feeder switch failure detected. Team is replacing the relay."
+  },
+  {
+    "id": "OUT-2026-0005",
+    "location": {
+      "line1": "Rajpath Highway Crossing",
+      "village": "Bopal",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": "380058"
+    },
+    "reason": "High Voltage Wire Snapped due to Storm",
+    "reasonCode": "wire_damage",
+    "status": "active",
+    "affectedHouseholds": 320,
+    "reportedAt": "2026-07-16T12:20:00+05:30",
+    "lastUpdated": "2026-07-16T12:30:00+05:30",
+    "estimatedRestoration": "2026-07-16T19:00:00+05:30",
+    "technician": null,
+    "notes": "Alert received. Dispatching crew shortly."
+  },
+  {
+    "id": "OUT-2026-0006",
+    "location": {
+      "line1": "GIDC Industrial Zone Phase 2",
+      "village": "Ankleshwar GIDC",
+      "city": "Bharuch",
+      "state": "Gujarat",
+      "pincode": "393002"
+    },
+    "reason": "Damaged Utility Pole from Vehicle Crash",
+    "reasonCode": "pole_damage",
+    "status": "in_progress",
+    "affectedHouseholds": 110,
+    "reportedAt": "2026-07-16T07:30:00+05:30",
+    "lastUpdated": "2026-07-16T11:45:00+05:30",
+    "estimatedRestoration": "2026-07-16T16:00:00+05:30",
+    "technician": { "id": "TECH-104", "name": "K. Sanghavi" },
+    "notes": "Pole replaced. Currently transferring lines to the new pole."
+  },
+  {
+    "id": "OUT-2026-0007",
+    "location": {
+      "line1": "Vikas Nagar Main Road",
+      "village": "Vikas Nagar",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "pincode": "390002"
+    },
+    "reason": "Transformer Failure due to Overloading",
+    "reasonCode": "transformer_failure",
+    "status": "resolved",
+    "affectedHouseholds": 500,
+    "reportedAt": "2026-07-15T14:00:00+05:30",
+    "lastUpdated": "2026-07-15T19:30:00+05:30",
+    "estimatedRestoration": "2026-07-15T20:00:00+05:30",
+    "technician": { "id": "TECH-102", "name": "R. Patel" },
+    "notes": "Transformer replaced. Supply restored and checked."
+  },
+  {
+    "id": "OUT-2026-0008",
+    "location": {
+      "line1": "Royal Palms Residency Area",
+      "village": "Vesu",
+      "city": "Surat",
+      "state": "Gujarat",
+      "pincode": "395007"
+    },
+    "reason": "Scheduled Transformer Maintenance",
+    "reasonCode": "scheduled_maintenance",
+    "status": "maintenance",
+    "affectedHouseholds": 650,
+    "reportedAt": "2026-07-16T09:00:00+05:30",
+    "lastUpdated": "2026-07-16T12:00:00+05:30",
+    "estimatedRestoration": "2026-07-16T13:00:00+05:30",
+    "technician": { "id": "TECH-102", "name": "R. Patel" },
+    "notes": "Annual transformer servicing and oil top-up."
+  },
+  {
+    "id": "OUT-2026-0009",
+    "location": {
+      "line1": "University Campus Road",
+      "village": "Vallabh Vidyanagar",
+      "city": "Anand",
+      "state": "Gujarat",
+      "pincode": "388120"
+    },
+    "reason": "Technical Fault in Underground Cable",
+    "reasonCode": "technical_fault",
+    "status": "in_progress",
+    "affectedHouseholds": 220,
+    "reportedAt": "2026-07-16T11:00:00+05:30",
+    "lastUpdated": "2026-07-16T12:15:00+05:30",
+    "estimatedRestoration": "2026-07-16T16:30:00+05:30",
+    "technician": { "id": "TECH-103", "name": "M. Mehta" },
+    "notes": "Fault location identified. Digging underway to splice cable."
+  },
+  {
+    "id": "OUT-2026-0010",
+    "location": {
+      "line1": "Lakeview Apartment Enclave",
+      "village": "Vastrapur",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": "380015"
+    },
+    "reason": "Tree Fell on Main Power Line",
+    "reasonCode": "tree_fall",
+    "status": "resolved",
+    "affectedHouseholds": 180,
+    "reportedAt": "2026-07-15T09:15:00+05:30",
+    "lastUpdated": "2026-07-15T12:45:00+05:30",
+    "estimatedRestoration": "2026-07-15T13:00:00+05:30",
+    "technician": { "id": "TECH-101", "name": "A. Sharma" },
+    "notes": "Tree cleared, snapped lines re-tensioned. Power restored."
+  },
+  {
+    "id": "OUT-2026-0011",
+    "location": {
+      "line1": "Station Road Near Railway Junction",
+      "village": "Bharuch Station",
+      "city": "Bharuch",
+      "state": "Gujarat",
+      "pincode": "392001"
+    },
+    "reason": "High Voltage Wire Snapped",
+    "reasonCode": "wire_damage",
+    "status": "resolved",
+    "affectedHouseholds": 340,
+    "reportedAt": "2026-07-14T18:30:00+05:30",
+    "lastUpdated": "2026-07-14T21:40:00+05:30",
+    "estimatedRestoration": "2026-07-14T22:00:00+05:30",
+    "technician": { "id": "TECH-104", "name": "K. Sanghavi" },
+    "notes": "Snapped jumper wire replaced on tower."
+  },
+  {
+    "id": "OUT-2026-0012",
+    "location": {
+      "line1": "Shreeji Temple Street",
+      "village": "Dakor",
+      "city": "Kheda",
+      "state": "Gujarat",
+      "pincode": "388225"
+    },
+    "reason": "Damaged Utility Pole",
+    "reasonCode": "pole_damage",
+    "status": "active",
+    "affectedHouseholds": 90,
+    "reportedAt": "2026-07-16T12:35:00+05:30",
+    "lastUpdated": "2026-07-16T12:38:00+05:30",
+    "estimatedRestoration": "2026-07-16T18:30:00+05:30",
+    "technician": null,
+    "notes": "Pole reported bent after heavy wind. Safety team inspecting."
+  },
+  {
+    "id": "OUT-2026-0013",
+    "location": {
+      "line1": "Green Valley Farm Area",
+      "village": "Kamrej",
+      "city": "Surat",
+      "state": "Gujarat",
+      "pincode": "394185"
+    },
+    "reason": "Technical Fault",
+    "reasonCode": "technical_fault",
+    "status": "active",
+    "affectedHouseholds": 75,
+    "reportedAt": "2026-07-16T12:10:00+05:30",
+    "lastUpdated": "2026-07-16T12:15:00+05:30",
+    "estimatedRestoration": "2026-07-16T15:00:00+05:30",
+    "technician": { "id": "TECH-104", "name": "K. Sanghavi" },
+    "notes": "Local fuse blown. Crew is replacing the fuse link."
+  },
+  {
+    "id": "OUT-2026-0014",
+    "location": {
+      "line1": "Chanakyapuri Extension",
+      "village": "Ghatlodia",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": "380061"
+    },
+    "reason": "Scheduled Substation Maintenance",
+    "reasonCode": "scheduled_maintenance",
+    "status": "maintenance",
+    "affectedHouseholds": 1200,
+    "reportedAt": "2026-07-16T08:00:00+05:30",
+    "lastUpdated": "2026-07-16T08:15:00+05:30",
+    "estimatedRestoration": "2026-07-16T13:00:00+05:30",
+    "technician": { "id": "TECH-103", "name": "M. Mehta" },
+    "notes": "Routine bus-bar cleaning and contact resistance measurements."
+  }
+]

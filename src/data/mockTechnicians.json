@@ -1,0 +1,34 @@
+[
+  {
+    "id": "TECH-101",
+    "name": "A. Sharma",
+    "email": "a.sharma@powerwatch.gov.in",
+    "phone": "+91 98765 43210",
+    "department": "Grid Maintenance - Zone 1",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ASharma"
+  },
+  {
+    "id": "TECH-102",
+    "name": "R. Patel",
+    "email": "r.patel@powerwatch.gov.in",
+    "phone": "+91 98765 43211",
+    "department": "Emergency Response Team - Zone 2",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=RPatel"
+  },
+  {
+    "id": "TECH-103",
+    "name": "M. Mehta",
+    "email": "m.mehta@powerwatch.gov.in",
+    "phone": "+91 98765 43212",
+    "department": "Substation Operations",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=MMehta"
+  },
+  {
+    "id": "TECH-104",
+    "name": "K. Sanghavi",
+    "email": "k.sanghavi@powerwatch.gov.in",
+    "phone": "+91 98765 43213",
+    "department": "High Voltage Transmission",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=KSanghavi"
+  }
+]
